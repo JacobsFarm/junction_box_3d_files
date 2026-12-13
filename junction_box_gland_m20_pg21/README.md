@@ -19,7 +19,7 @@ The boxes differ only in the hole in the four screw posts.
 | [`box_m20_pg21_ruthex_m3.stl`](box_m20_pg21_ruthex_m3.stl) | Ruthex M3 heat-set insert | 4.2 mm |
 | [`box_m20_pg21_ruthex_m4.stl`](box_m20_pg21_ruthex_m4.stl) | Ruthex M4 heat-set insert | 5.8 mm |
 | [`box_m20_pg21_chinese_m4.stl`](box_m20_pg21_chinese_m4.stl) | Generic (Chinese) M4 heat-set insert | 4.8 mm |
-| [`box_m20_pg21_woodscrew.stl`](box_m20_pg21_woodscrew.stl) | Wood screw, directly into the plastic | 4 mm |
+| [`box_m20_pg21_woodscrew.stl`](box_m20_pg21_woodscrew.stl) | Wood screw, directly into the plastic | 3.9 mm |
 
 ![Box](images/box.png)
 

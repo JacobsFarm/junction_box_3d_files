@@ -40,7 +40,7 @@ Then print **one box and one lid**:
 | `ruthex_m3` | Ruthex M3 heat-set insert | 4.2 mm |
 | `ruthex_m4` | Ruthex M4 heat-set insert | 5.8 mm |
 | `chinese_m4` | Generic (Chinese) M4 heat-set insert | 4.8 mm |
-| `woodscrew` | Wood screw, directly into the plastic | 4.0 mm |
+| `woodscrew` | Wood screw, directly into the plastic | 3.9 mm |
 
 Generic inserts differ per seller. Measure yours before printing.
 

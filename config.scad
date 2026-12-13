@@ -30,7 +30,7 @@ insert_sizes = [
     ["ruthex_m3",  4.2, "Ruthex M3 heat-set insert"],
     ["ruthex_m4",  5.8, "Ruthex M4 heat-set insert"],
     ["chinese_m4", 4.8, "Generic (Chinese) M4 heat-set insert"],
-    ["woodscrew",  4.0, "Wood screw, directly into the plastic"]
+    ["woodscrew",  3.9, "Wood screw, directly into the plastic"]
 ];
 
 // --- Versions built by export.py: [left gland, right gland] ----------
